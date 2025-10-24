@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KISS - A Lenda do Rock</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+
+  <style>
+    body {
+      background: radial-gradient(circle at top, #1a1a1a 0%, #000000 100%);
+      color: #f1f1f1;
+      font-family: 'Impact', 'Arial Black', sans-serif;
+      user-select: none;
+      transition: background 0.5s, color 0.5s;
+      font-size: 100%;
+    }
+
+    /* ===== MODO ALTO CONTRASTE ===== */
+    body.contraste {
+      background: #ffffff !important;
+      color: #000000 !important;
+    }
+
+    h1, h2 {
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      text-shadow: 2px 2px 8px #ff0000, 0 0 10px #a020f0;
+    }
+
+    h1 {
+      color: #e6e6e6;
+      font-size: 2.4rem;
+      text-align: center;
+    }
+
+    img.logo {
+      display: block;
+      margin: 0 auto 1rem auto;
+      width: 180px;
+      filter: drop-shadow(0 0 10px #ff0000);
+    }
+
+    .bloco {
+      margin: 1rem auto;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(255, 0, 0, 0.5);
+      background: linear-gradient(145deg, #0f0f0f, #1c1c1c);
+      border: 1px solid #444;
+    }
+
+    .accordion-button {
+      background: linear-gradient(90deg, #111 0%, #330033 100%);
+      color: #fff;
+      font-weight: bold;
+      text-shadow: 1px 1px 5px #ff0000;
+      border: none;
+    }
+
+    .accordion-button.collapsed {
+      background: linear-gradient(90deg, #1a1a1a 0%, #2a0a2a 100%);
+      color: #ccc;
+      text-shadow: none;
+    }
+
+    .accordion-button:not(.collapsed) {
+      color: #ff0000;
+      background: linear-gradient(90deg, #330033 0%, #000 100%);
+      box-shadow: inset 0 0 10px #ff0000;
+    }
+
+    .comentario {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 1rem;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      border: 1px solid #444;
+      color: #ccc;
+    }
+
+    .comentario img {
+      width: 100%;
+      border-radius: 10px;
+      margin: 1rem 0;
+      box-shadow: 0 0 15px #ff0000;
+    }
+
+    /* ===== MENU DE ACESSIBILIDADE ===== */
+    .menu-acessibilidade {
+      position: fixed;
+      top: 2rem;
+      right: 20px;
+      z-index: 1000;
+      background: rgba(0, 0, 0, 0.8);
+      padding: 0.75rem 1rem;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ff0000;
+    }
+
+    .menu-acessibilidade button {
+      background: linear-gradient(90deg, #ff0000, #6600ff);
+      border: none;
+      color: #fff;
+      font-weight: bold;
+      margin: 0.2rem;
+      padding: 0.5rem 0.75rem;
+      border-radius: 8px;
+      box-shadow: 0 0 6px #a020f0;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .menu-acessibilidade button:hover {
+      background: linear-gradient(90deg, #6600ff, #ff0000);
+      box-shadow: 0 0 10px #ff0000;
+    }
+
+    p.text-center {
+      color: #bbb;
+    }
+  </style>
+</head>
+<body class="p-4">
+
+  <!-- MENU DE ACESSIBILIDADE -->
+  <div class="menu-acessibilidade">
+    <button id="aumentar">A+</button>
+    <button id="diminuir">A-</button>
+    <button id="contraste">🎨</button>
+  </div>
+
+  <!-- LOGO -->
+  <img src="https://m.media-amazon.com/images/I/71GCyFT3-TL._AC_UF894,1000_QL80_.jpg" alt="Logo da banda KISS" class="logo">
+
+  <h1 class="mb-4">🤘 KISS - O Poder do Rock!</h1>
+  <p class="text-center">Entre no mundo da banda mais explosiva da história! 🎤🔥</p>
+
+  <div class="accordion" id="accordionExample">
+    <!-- História -->
+    <div class="accordion-item bloco">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#historia">
+          História da Banda
+        </button>
+      </h2>
+      <div id="historia" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body comentario">
+          O KISS foi formado em Nova York em 1973 por Paul Stanley e Gene Simmons.
+          <br><br>
+          <img src="https://upload.wikimedia.org/wikipedia/pt/7/72/Kiss_destroyer.jpg" alt="KISS em 1977, com a formação clássica">
+          A formação clássica incluía Paul Stanley (The Starchild), Gene Simmons (The Demon), Ace Frehley (The Spaceman) e Peter Criss (The Catman).
+        </div>
+      </div>
+    </div>
+
+    <!-- Maquiagem -->
+    <div class="accordion-item bloco">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#maquiagem">
+          Maquiagem e Personagens
+        </button>
+      </h2>
+      <div id="maquiagem" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body comentario">
+          <img src="https://i.discogs.com/QD6jJYCDGJ_v8UkQbiqvhSbgZWmXq4EDLJIfEpekfZw/rs:fit/g:sm/q:90/h:600/w:576/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9BLTE1MzA3/My0xNjgyNjA1MjY4/LTk4NTcuanBlZw.jpeg" alt="Integrantes do KISS maquiados no palco">
+          Cada membro do KISS criou um personagem teatral:
+          <ul>
+            <li>🎭 <b>Paul Stanley – The Starchild</b></li>
+            <li>👹 <b>Gene Simmons – The Demon</b></li>
+            <li>🪐 <b>Ace Frehley – The Spaceman</b></li>
+            <li>🐱 <b>Peter Criss – The Catman</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Álbuns -->
+    <div class="accordion-item bloco">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#albuns">
+          Álbuns Icônicos
+        </button>
+      </h2>
+      <div id="albuns" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body comentario">
+          <ul>
+            <li><b>Destroyer</b> (1976) – “Detroit Rock City”</li>
+            <li><b>Alive!</b> (1975) – o disco ao vivo lendário</li>
+            <li><b>Love Gun</b> (1977) – energia pura</li>
+          </ul>
+          <img src="https://igormiranda.com.br/wp-content/uploads/2021/11/Kiss-Rock-and-Roll-Over-capa-1976.jpg" alt="Capa do álbum Destroyer">
+        </div>
+      </div>
+    </div>
+
+    <!-- Curiosidades -->
+    <div class="accordion-item bloco">
+      <h2 class="accordion-header">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#curiosidades">
+          Curiosidades
+        </button>
+      </h2>
+      <div id="curiosidades" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+        <div class="accordion-body comentario">
+          <ul>
+            <li>🔥 O KISS já vendeu mais de 100 milhões de álbuns.</li>
+            <li>🩸 O sangue dos membros foi usado em uma HQ da Marvel.</li>
+            <li>🎆 Seus shows têm mais fogos que muitos réveillons!</li>
+          </ul>
+          <img src="https://s2-g1.glbimg.com/9LSNVWgAwFYRCkmHkro0qsi2LE4=/0x0:1600x1067/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/q/2/qXDVZEQmAAyHpuBHwUXg/banda-kiss.jpeg" alt="KISS ao vivo na turnê End of the Road">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="text-center mt-4">👅 Rock and Roll All Nite — And Party Every Day!</p>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Executa o script só depois que o DOM estiver pronto
+    document.addEventListener("DOMContentLoaded", function() {
+      let fonte = 100;
+      const corpo = document.body;
+
+      document.getElementById("aumentar").addEventListener("click", () => {
+        fonte += 10;
+        corpo.style.fontSize = fonte + "%";
+      });
+
+      document.getElementById("diminuir").addEventListener("click", () => {
+        fonte -= 10;
+        if (fonte < 70) fonte = 70;
+        corpo.style.fontSize = fonte + "%";
+      });
+
+      document.getElementById("contraste").addEventListener("click", () => {
+        corpo.classList.toggle("contraste");
+      });
+    });
+  </script>
+</body>
+</html>
